@@ -82,5 +82,3 @@ Future improvements could include:
 - Scikit-Learn (K-Means)
 
 ---
-
-## MLPR Lab 5 – Face Detection and Clustering Assignment
